@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+.env
+*.log
+.DS_Store
+
+# React / Frontend
+client/node_modules/
+client/build/
+
+# Backend
+server/node_modules/
